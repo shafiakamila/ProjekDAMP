@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Living without mother - Shafia Kamila</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-primary: #DCD4CB;
+            --text-main: #6B4A2E;
+            --accent-plum: #923B5B;
+            --white-pure: #FFFFFF;
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 40px 0;
+            border-bottom: 1px solid rgba(159, 150, 121, 0.4);
+        }
+
+        .header-flex { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: var(--font-heading); font-size: 1.6rem; font-weight: 600; }
+        nav ul { display: flex; list-style: none; gap: 15px; }
+
+        nav a {
+            font-size: 1.05rem; padding: 10px 12px; color: var(--text-main);
+            display: inline-flex; align-items: center; gap: 8px; border-radius: 8px; text-decoration: none;
+        }
+        nav a:hover { background-color: rgba(255, 255, 255, 0.25); color: var(--accent-plum); }
+
+        .article-container {
+            background: rgba(255, 255, 255, 0.5);
+            padding: 40px;
+            border-radius: 12px;
+            margin: 50px 0;
+            border: 1px solid rgba(159, 150, 121, 0.2);
+        }
+
+        .back-link {
+            display: inline-flex; align-items: center; gap: 6px;
+            color: var(--accent-plum); text-decoration: none; font-size: 0.95rem; margin-bottom: 25px;
+        }
+
+        .post-meta {
+            font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;
+            color: var(--accent-plum); margin-bottom: 15px; font-weight: 600;
+        }
+
+        .post-title { font-family: var(--font-heading); font-size: 2.3rem; line-height: 1.3; margin-bottom: 25px; }
+        .post-content p { margin-bottom: 20px; font-weight: 300; font-size: 1.05rem; text-align: justify; }
+
+        .article-actions {
+            display: flex; gap: 12px; padding-top: 25px; margin-top: 35px;
+            border-top: 1px solid rgba(107, 74, 46, 0.15); flex-wrap: wrap;
+        }
+
+        .action-btn {
+            display: flex; align-items: center; gap: 8px; padding: 10px 18px;
+            border-radius: 20px; font-size: 0.9rem; background-color: var(--white-pure);
+            color: var(--text-main); border: 1px solid rgba(107, 74, 46, 0.2); cursor: pointer; transition: all 0.3s;
+        }
+        .action-btn:hover { background-color: var(--text-main); color: var(--white-pure); transform: translateY(-2px); }
+
+        footer { background-color: var(--text-main); color: var(--bg-primary); padding: 30px 0; text-align: center; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="logo">Halaman Kata</div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="writing.html"><i class="fa-solid fa-pen-nib"></i> Writing</a></li>
+                    <li><a href="about.html"><i class="fa-solid fa-user"></i> About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="article-container">
+            <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Kembali ke Beranda</a>
+            <div class="post-meta"><i class="fa-solid fa-feather"></i> Personal Essay • Februari 2026</div>
+            <h1 class="post-title">Living without mother</h1>
+            
+            <div class="post-content">
+                <p>An honest reflection on grief, growth, and the spaces left empty. Learning how to navigate adulthood while constantly holding onto the memories and lessons that shape who I am today.</p>
+                <p>There is a unique kind of quietness that fills a home when a mother is no longer there. It forces you to grow up a bit faster, to learn how to soothe your own storms. Yet, in every small victory and quiet decision, I find remnants of her guidance, proving that love doesn't vanish—it just changes form.</p>
+            </div>
+
+            <div class="article-actions">
+                <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                <button class="action-btn"><i class="fa-regular fa-comment"></i> Komen</button>
+                <button class="action-btn"><i class="fa-solid fa-share"></i> Share</button>
+                <button class="action-btn" onclick="navigator.clipboard.writeText(window.location.href); alert('Link artikel berhasil disalin!');"><i class="fa-solid fa-link"></i> Salin Link</button>
+            </div>
+        </div>
+    </main>
+
+    <footer><p>&copy; 2026 Halaman Kata milik Shafia.</p></footer>
+</body>
+</html>

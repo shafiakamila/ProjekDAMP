@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Halaman Kata milik Shafia</title>
+
+    <!-- Google Fonts for Elegant & Comfortable Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- FontAwesome for Responsive & Fluid Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <style>
+      /* --- COLOR PALETTE & VARIABLES --- */
+      :root {
+        --bg-primary: #dcd4cb; /* Soft Light Grey/Beige */
+        --text-main: #6b4a2e; /* Deep Earthy Brown */
+        --accent-plum: #923b5b; /* Rich Plum/Burgundy */
+        --accent-sage: #9f9679; /* Muted Sage/Olive */
+        --accent-blue: #aabaaf; /* Soft Pastel Blue/Grey */
+        --white-pure: #ffffff;
+
+        --font-heading: "Playfair Display", serif;
+        --font-body: "Inter", sans-serif;
+      }
+
+      /* --- GLOBAL RESETS --- */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background-color: var(--bg-primary);
+        color: var(--text-main);
+        font-family: var(--font-body);
+        line-height: 1.7;
+        font-size: 1rem;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--text-main);
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+
+      a:hover {
+        color: var(--accent-plum);
+      }
+
+      /* --- LAYOUT CONTAINER --- */
+      .container {
+        width: 90%;
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* --- HEADER & NAVIGATION --- */
+      header {
+        padding: 40px 0;
+        border-bottom: 1px solid rgba(159, 150, 121, 0.4);
+      }
+
+      .header-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .brand-profile {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+      }
+
+      /* Mini Top Profile Picture - Mengunci area wajah Shafia */
+      .avatar-mini {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: 54% 22%;
+        border: 2px solid var(--text-main);
+        background-color: var(--accent-blue);
+      }
+
+      .logo {
+        font-family: var(--font-heading);
+        font-size: 1.6rem;
+        font-weight: 600;
+        color: var(--text-main);
+        letter-spacing: -0.5px;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 15px;
+        align-items: center;
+      }
+
+      nav a {
+        font-size: 1.05rem;
+        padding: 10px 12px;
+        color: var(--text-main);
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        border-radius: 8px;
+      }
+
+      nav a i {
+        font-size: 1.1rem;
+        transition: transform 0.3s;
+      }
+
+      nav a:hover {
+        background-color: rgba(255, 255, 255, 0.25);
+      }
+
+      nav a:hover i {
+        transform: translateY(-2px);
+        color: var(--text-main);
+      }
+
+      /* --- HERO SECTION --- */
+      .hero {
+        padding: 60px 0 80px 0;
+        text-align: center;
+        max-width: 750px;
+        margin: 0 auto;
+      }
+
+      .hero h1 {
+        font-family: var(--font-heading);
+        font-size: 2.8rem;
+        font-weight: 400;
+        line-height: 1.3;
+        margin-bottom: 20px;
+        color: var(--text-main);
+      }
+
+      .hero h1 em {
+        color: var(--accent-plum);
+        font-style: italic;
+      }
+
+      .hero p {
+        font-size: 1.1rem;
+        color: var(--text-main);
+        opacity: 0.85;
+        font-weight: 300;
+      }
+
+      /* --- MAIN CONTENT & BLOG POSTS --- */
+      .main-layout {
+        display: grid;
+        grid-template-columns: 2.1fr 1fr;
+        gap: 50px;
+        padding-bottom: 100px;
+      }
+
+      .posts-feed {
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+      }
+
+      .post-card.latest {
+        border-left: 4px solid var(--accent-plum);
+        background: rgba(255, 255, 255, 0.6);
+      }
+
+      .post-card {
+        background: rgba(255, 255, 255, 0.35);
+        padding: 35px;
+        border-radius: 12px;
+        border: 1px solid rgba(159, 150, 121, 0.2);
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease;
+        position: relative;
+      }
+
+      .post-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px rgba(107, 74, 46, 0.06);
+      }
+
+      .post-meta {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: var(--accent-plum);
+        margin-bottom: 12px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .post-title {
+        font-family: var(--font-heading);
+        font-size: 1.75rem;
+        margin-bottom: 15px;
+        line-height: 1.3;
+      }
+
+      /* --- PERBAIKAN: Judul katalog di home bisa diklik (Warna Cokelat) --- */
+      .post-title a {
+        color: var(--text-main);
+      }
+
+      .post-title a:hover {
+        color: var(--accent-plum);
+      }
+
+      .post-excerpt {
+        font-size: 0.98rem;
+        margin-bottom: 20px;
+        opacity: 0.9;
+        font-weight: 300;
+      }
+
+      /* --- SIDEBAR --- */
+      .sidebar {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+      }
+
+      .widget {
+        background-color: var(--accent-blue);
+        padding: 30px;
+        border-radius: 12px;
+        color: var(--text-main);
+      }
+
+      /* Main Profile Photo in Widget - Sempurna membingkai wajah Shafia */
+      .profile-container {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .avatar-main {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: 54% 22%;
+        border: 3px solid var(--white-pure);
+        box-shadow: 0 4px 12px rgba(107, 74, 46, 0.15);
+        background-color: var(--bg-primary);
+      }
+
+      .widget h3 {
+        font-family: var(--font-heading);
+        font-size: 1.35rem;
+        margin-bottom: 15px;
+        color: var(--text-main);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .widget p {
+        font-size: 0.95rem;
+        font-weight: 300;
+        line-height: 1.6;
+        text-align: justify;
+      }
+
+      /* Responsif Jari Touch-Target Ikon Sosmed di HP */
+      .social-links {
+        display: flex;
+        gap: 16px;
+        margin-top: 25px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .social-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        background-color: var(--white-pure);
+        color: var(--text-main);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+        transition: all 0.3s ease;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+      }
+
+      .social-icon:hover {
+        background-color: var(--accent-plum);
+        color: var(--white-pure);
+        transform: scale(1.1) translateY(-2px);
+      }
+
+      .tag-cloud {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 15px;
+      }
+
+      .tag {
+        background-color: var(--bg-primary);
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 500;
+        color: var(--text-main);
+      }
+
+      .tag:hover {
+        background-color: var(--accent-plum);
+        color: var(--white-pure);
+      }
+
+      /* --- FOOTER --- */
+      footer {
+        background-color: var(--textMain);
+        color: var(--bg-primary);
+        padding: 40px 0;
+        text-align: center;
+        font-size: 0.9rem;
+        font-weight: 300;
+      }
+
+      footer p {
+        opacity: 0.8;
+      }
+
+      /* --- RESPONSIVE DESIGN (MEDIA QUERIES) --- */
+      @media (max-width: 900px) {
+        .main-layout {
+          grid-template-columns: 1fr;
+          gap: 50px;
+        }
+
+        .hero h1 {
+          font-size: 2.3rem;
+        }
+      }
+
+      @media (max-width: 550px) {
+        .header-flex {
+          flex-direction: column;
+          text-align: center;
+          padding-bottom: 10px;
+        }
+
+        .brand-profile {
+          flex-direction: column;
+          gap: 10px;
+        }
+
+        nav ul {
+          gap: 5px;
+          margin-top: 10px;
+          justify-content: center;
+        }
+
+        nav a {
+          font-size: 1rem;
+          padding: 8px 10px;
+        }
+
+        .hero {
+          padding: 40px 0 50px 0;
+        }
+
+        .hero h1 {
+          font-size: 1.85rem;
+        }
+
+        .post-card {
+          padding: 25px;
+        }
+
+        .post-title {
+          font-size: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header & Navigation -->
+    <header>
+      <div class="container header-flex">
+        <div class="brand-profile">
+          <!-- Memanggil file shafia.jpeg milikmu -->
+          <img
+            src="shafia.jpeg"
+            alt="Shafia Kamila"
+            class="avatar-mini"
+            onerror="
+              this.src =
+                'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=60'
+            "
+          />
+          <div class="logo">Halaman Kata milik Shafia</div>
+        </div>
+        <nav>
+          <ul>
+            <!-- PERBAIKAN: Menu navigasi sekarang menunjuk ke file asli -->
+            <li>
+              <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+            </li>
+            <li>
+              <a href="writing.html"
+                ><i class="fa-solid fa-pen-nib"></i> Writing</a
+              >
+            </li>
+            <li>
+              <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Intro Section -->
+    <section class="hero container">
+      <h1>
+        Welcome to my quiet corner of the web, where I write about
+        <em>life, love, and human</em>.
+      </h1>
+      <p>
+        A beautiful collection of messy thoughts, creative analysis rooted in
+        passion and empathy compiled by Shafia Kamila.
+      </p>
+    </section>
+
+    <!-- Main Content Area -->
+    <main class="container main-layout">
+      <!-- Blog Posts Feed (Katalog) -->
+      <section class="posts-feed" id="posts">
+        <!-- Latest Post -->
+        <article class="post-card latest">
+          <!-- PERBAIKAN: Tambah tanggal rilis (Maret 2026) -->
+          <div class="post-meta">
+            <i class="fa-solid fa-star"></i> Latest Article • Psychology • Maret
+            2026
+          </div>
+          <!-- PERBAIKAN: Judul katalog di home bisa diklik (Warna Cokelat) -->
+          <h2 class="post-title">
+            <a href="connection-detail.html"
+              >Why do We Crave for Connections?</a
+            >
+          </h2>
+          <p class="post-excerpt">
+            Exploring the profound human design behind our endless need to see
+            and be seen. In a hyper-connected world, why does genuine closeness
+            still feel so hard to reach? Here is my personal analysis on modern
+            vulnerability...
+          </p>
+          <!-- PERBAIKAN: TANPA tombol like/komen di home -->
+        </article>
+
+        <!-- Post 2 -->
+        <article class="post-card">
+          <!-- PERBAIKAN: Tambah tanggal rilis (Februari 2026) -->
+          <div class="post-meta">
+            <i class="fa-solid fa-feather"></i> Personal Essay • Februari 2026
+          </div>
+          <!-- PERBAIKAN: Judul katalog di home bisa diklik (Warna Cokelat) -->
+          <h2 class="post-title">
+            <a href="mother-detail.html">Living Without Mother</a>
+          </h2>
+          <p class="post-excerpt">
+            An honest reflection on grief, growth, and the spaces left empty.
+            Learning how to navigate adulthood while constantly holding onto the
+            memories and lessons that shape who I am today.
+          </p>
+          <!-- PERBAIKAN: TANPA tombol like/komen di home -->
+        </article>
+
+        <!-- Post 3 -->
+        <article class="post-card">
+          <div class="post-meta">
+            <i class="fa-solid fa-hourglass-half"></i> Journal • Januari 2026
+          </div>
+          <h2 class="post-title">
+            <a href="#">Being Most Clueless Than Ever at 19yo</a>
+          </h2>
+          <p class="post-excerpt">
+            They say your youth is for figuring things out, but nobody warns you
+            about the overwhelming noise of choices. A vulnerable log written
+            late at night about embracing the unknown at nineteen.
+          </p>
+        </article>
+
+        <!-- Post 4 -->
+        <article class="post-card">
+          <div class="post-meta">
+            <i class="fa-solid fa-code"></i> Life & Tech • Desember 2025
+          </div>
+          <h2 class="post-title">
+            <a href="#"
+              >What Living Means as Both a Computer Science Student and Ordinary
+              Average Girl?</a
+            >
+          </h2>
+          <p class="post-excerpt">
+            Balancing the logical, rigid world of algorithms and data structures
+            with the soft, unpredictable reality of just being a normal teenage
+            girl. Finding poetry inside the code and beauty outside of it.
+          </p>
+        </article>
+
+        <!-- Post 5 -->
+        <article class="post-card">
+          <div class="post-meta">
+            <i class="fa-solid fa-heart-crack"></i> Philosophy • November 2025
+          </div>
+          <h2 class="post-title">
+            <a href="#">You don't hate someone you don't love enough</a>
+          </h2>
+          <p class="post-excerpt">
+            Deconstructing the thin, fragile line between intense resentment and
+            deep care. Why our strongest negative emotions are often just
+            misplaced, passionate attachments in disguise.
+          </p>
+        </article>
+      </section>
+
+      <!-- Sidebar Components -->
+      <aside class="sidebar" id="about">
+        <!-- About Me Widget -->
+        <div class="widget">
+          <div class="profile-container">
+            <!-- Memanggil file shafia.jpeg milikmu -->
+            <img
+              src="shafia.jpeg"
+              alt="Shafia Kamila Profile"
+              class="avatar-main"
+              onerror="
+                this.src =
+                  'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=60'
+              "
+            />
+          </div>
+          <h3>
+            <i
+              class="fa-solid fa-sparkles"
+              style="color: var(--accent-plum)"
+            ></i>
+            Shafia Kamila
+          </h3>
+          <p>
+            Hai! Selamat datang di Halaman milik Sofie! (origanally called
+            ‘Sofia’)This site is where im going to practice writing and share
+            any of my writings about everything im dwelling and questioning
+            about. You guys all ARE PLEASINGLY WELCOME to share any feedbacks on
+            the comment section. I’ll be certainly looking forward to it and I
+            am wishing you a wonderful journey with Halaman Sofie!
+          </p>
+          <div class="social-links">
+            <a
+              href="https://instagram.com/soffeiy"
+              class="social-icon"
+              aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a
+              href="https://line.me/ti/p/~@soffeit"
+              class="social-icon"
+              aria-label="Line"
+              ><i
+                class="fa-brands fa-line"
+                style="color: var(--accent-plum)"
+              ></i
+            ></a>
+            <a
+              href="https://github.com/shafiakamila"
+              class="social-icon"
+              aria-label="GitHub"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a
+              href="mailto:shafiakamila42522007@gmail.com"
+              class="social-icon"
+              aria-label="Email"
+              ><i class="fa-solid fa-envelope"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Categories Widget -->
+        <div
+          class="widget"
+          style="
+            background-color: transparent;
+            border: 1px solid var(--accent-sage);
+            padding: 25px;
+          "
+        >
+          <h3><i class="fa-solid fa-tags"></i> Topics</h3>
+          <div class="tag-cloud">
+            <a href="#" class="tag">Essays</a>
+            <a href="#" class="tag">Computer Science</a>
+            <a href="#" class="tag">Journal</a>
+            <a href="#" class="tag">Reflections</a>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2026 Halaman Kata milik Shafia. Built with comfort and
+          elegance.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

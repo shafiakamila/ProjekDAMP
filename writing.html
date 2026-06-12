@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Writing - Halaman Kata milik Shafia</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-primary: #DCD4CB;
+            --text-main: #6B4A2E; /* Warna Cokelat Utama */
+            --accent-plum: #923B5B;
+            --accent-sage: #9F9679;
+            --accent-blue: #AABAAF;
+            --white-pure: #FFFFFF;
+            
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 40px 0;
+            border-bottom: 1px solid rgba(159, 150, 121, 0.4);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .brand-profile {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .avatar-mini {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: 54% 22%; 
+            border: 2px solid var(--accent-plum);
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+        }
+
+        nav a {
+            font-size: 1.05rem; 
+            padding: 10px 12px;
+            color: var(--text-main);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border-radius: 8px;
+            text-decoration: none;
+        }
+
+        nav a:hover, nav a.active {
+            background-color: rgba(255, 255, 255, 0.25);
+            color: var(--accent-plum);
+        }
+
+        .hero {
+            padding: 50px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-family: var(--font-heading);
+            font-size: 2.5rem;
+            font-weight: 400;
+            color: var(--text-main);
+        }
+
+        .posts-feed {
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            padding-bottom: 80px;
+        }
+
+        .post-card {
+            background: rgba(255, 255, 255, 0.35);
+            padding: 35px;
+            border-radius: 12px;
+            border: 1px solid rgba(159, 150, 121, 0.2);
+        }
+
+        .post-meta {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-plum);
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        .post-title {
+            font-family: var(--font-heading);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            color: var(--text-main);
+        }
+
+        .post-excerpt {
+            font-size: 1rem;
+            margin-bottom: 25px;
+            opacity: 0.9;
+            font-weight: 300;
+        }
+
+        /* Interactions Section */
+        .article-actions {
+            display: flex;
+            gap: 15px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(107, 74, 46, 0.15);
+            flex-wrap: wrap;
+        }
+
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            background-color: var(--white-pure);
+            color: var(--text-main);
+            border: 1px solid rgba(107, 74, 46, 0.2);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .action-btn:hover {
+            background-color: var(--text-main);
+            color: var(--white-pure);
+            transform: translateY(-2px);
+        }
+
+        footer {
+            background-color: var(--text-main);
+            color: var(--bg-primary);
+            padding: 30px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 550px) {
+            .header-flex { flex-direction: column; text-align: center; }
+            nav ul { justify-content: center; }
+            .post-card { padding: 25px; }
+            .article-actions { justify-content: space-between; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-flex">
+            <div class="brand-profile">
+                <img src="shafia.jpeg" alt="Shafia Kamila" class="avatar-mini" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&auto=format&fit=crop&q=60'">
+                <div class="logo">Halaman Kata</div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="writing.html" class="active"><i class="fa-solid fa-pen-nib"></i> Writing</a></li>
+                    <li><a href="about.html"><i class="fa-solid fa-user"></i> About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero container">
+        <h1>Arsip Tulisan</h1>
+    </section>
+
+    <main class="container">
+        <section class="posts-feed">
+            
+            <!-- Artikel Terakhir -->
+            <article class="post-card">
+                <div class="post-meta"><i class="fa-solid fa-star"></i> Latest Article • Psychology</div>
+                <h2 class="post-title">Why do We Crave for Connections?</h2>
+                <p class="post-excerpt">Exploring the profound human design behind our endless need to see and be seen. In a hyper-connected world, why does genuine closeness still feel so hard to reach? Here is my personal analysis on modern vulnerability...</p>
+                <div class="article-actions">
+                    <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                    <button class="action-btn"><i class="fa-regular fa-comment"></i> Komen</button>
+                    <button class="action-btn"><i class="fa-solid fa-share"></i> Share</button>
+                    <button class="action-btn"><i class="fa-solid fa-link"></i> Salin Link</button>
+                </div>
+            </article>
+
+            <!-- Artikel Living Without a Mother -->
+            <article class="post-card">
+                <div class="post-meta"><i class="fa-solid fa-feather"></i> Personal Essay</div>
+                <h2 class="post-title">Living without mother</h2>
+                <p class="post-excerpt">An honest reflection on grief, growth, and the spaces left empty. Learning how to navigate adulthood while constantly holding onto the memories and lessons that shape who I am today.</p>
+                <div class="article-actions">
+                    <button class="action-btn"><i class="fa-regular fa-heart"></i> Like</button>
+                    <button class="action-btn"><i class="fa-regular fa-comment"></i> Komen</button>
+                    <button class="action-btn"><i class="fa-solid fa-share"></i> Share</button>
+                    <button class="action-btn"><i class="fa-solid fa-link"></i> Salin Link</button>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Halaman Kata milik Shafia.</p>
+    </footer>
+
+</body>
+</html>

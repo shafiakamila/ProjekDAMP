@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why do We Crave for Connections? - Shafia Kamila</title>
+    
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --bg-primary: #DCD4CB;
+            --text-main: #6B4A2E; /* Warna cokelat utama */
+            --accent-plum: #923B5B;
+            --accent-sage: #9F9679;
+            --accent-blue: #AABAAF;
+            --white-pure: #FFFFFF;
+            
+            --font-heading: 'Playfair Display', serif;
+            --font-body: 'Inter', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            font-family: var(--font-body);
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 750px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Navigation */
+        header {
+            padding: 40px 0;
+            border-bottom: 1px solid rgba(159, 150, 121, 0.4);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: var(--text-main);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 15px;
+        }
+
+        nav a {
+            font-size: 1.05rem; 
+            padding: 10px 12px;
+            color: var(--text-main);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+            color: var(--accent-plum);
+        }
+
+        /* Article Card Container */
+        .article-container {
+            background: rgba(255, 255, 255, 0.45);
+            padding: 45px;
+            border-radius: 12px;
+            margin: 50px 0 100px 0;
+            border: 1px solid rgba(159, 150, 121, 0.2);
+            box-shadow: 0 10px 30px rgba(107, 74, 46, 0.03);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            color: var(--accent-plum);
+            text-decoration: none;
+            font-size: 0.95rem;
+            margin-bottom: 30px;
+            font-weight: 500;
+            transition: transform 0.2s ease;
+        }
+
+        .back-link:hover {
+            transform: translateX(-4px);
+            color: var(--text-main);
+        }
+
+        .post-meta {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--accent-plum);
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .post-title {
+            font-family: var(--font-heading);
+            font-size: 2.4rem;
+            line-height: 1.3;
+            margin-bottom: 25px;
+            color: var(--text-main);
+        }
+
+        .post-content p {
+            margin-bottom: 22px;
+            font-weight: 300;
+            font-size: 1.05rem;
+            text-align: justify;
+            opacity: 0.95;
+        }
+
+        /* Interactions Section inside Article */
+        .article-actions {
+            display: flex;
+            gap: 12px;
+            padding-top: 25px;
+            margin-top: 40px;
+            border-top: 1px solid rgba(107, 74, 46, 0.15);
+            flex-wrap: wrap;
+        }
+
+        .action-btn {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            background-color: var(--white-pure);
+            color: var(--text-main);
+            border: 1px solid rgba(107, 74, 46, 0.2);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .action-btn:hover {
+            background-color: var(--text-main);
+            color: var(--white-pure);
+            transform: translateY(-2px);
+        }
+
+        .action-btn i {
+            font-size: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-main);
+            color: var(--bg-primary);
+            padding: 35px 0;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 550px) {
+            .header-flex { flex-direction: column; text-align: center; }
+            nav ul { justify-content: center; }
+            .article-container { padding: 25px; margin: 30px 0 60px 0; }
+            .post-title { font-size: 1.85rem; }
+            .article-actions { justify-content: space-between; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigasi -->
+    <header>
+        <div class="container header-flex">
+            <div class="logo">Halaman Kata</div>
+            <nav>
+                <ul>
+                    <!-- Menggunakan ./ agar navigasi kembali ke Home (index.html) aman & akurat -->
+                    <li><a href="./index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                    <li><a href="./writing.html"><i class="fa-solid fa-pen-nib"></i> Writing</a></li>
+                    <li><a href="./about.html"><i class="fa-solid fa-user"></i> About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Konten Utama Artikel -->
+    <main class="container">
+        <article class="article-container">
+            <a href="./index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Kembali ke Beranda</a>
+            
+            <div class="post-meta"><i class="fa-solid fa-star"></i> Latest Article • Psychology • Maret 2026</div>
+            <h1 class="post-title">Why do We Crave for Connections?</h1>
+            
+            <div class="post-content">
+                <p>Exploring the profound human design behind our endless need to see and be seen. In a hyper-connected world, why does genuine closeness still feel so hard to reach? Here is my personal analysis on modern vulnerability.</p>
+                <p>We swipe, we like, we comment, yet the spaces between us often feel wider than ever. True connection requires us to step out of our curated digital personas and embrace the raw, unfiltered parts of who we are. It is terrifying, but it is the only way we truly satisfy that innate hunger to belong.</p>
+                <p>In the end, vulnerability isn't a sign of weakness; it's our ultimate bridge toward building real, resilient relationships that stand the test of digital isolation.</p>
+            </div>
+
+            <!-- Bagian Interaksi: Like, Komen, Share, Salin Link -->
+            <div class="article-actions">
+                <button class="action-btn" onclick="alert('Terima kasih sudah memberikan Like pada tulisan ini! ❤️')"><i class="fa-regular fa-heart"></i> Like</button>
+                <button class="action-btn" onclick="alert('Fitur komentar akan segera hadir!')"><i class="fa-regular fa-comment"></i> Komen</button>
+                <button class="action-btn" onclick="alert('Gunakan tombol Salin Link untuk membagikan artikel ini!')"><i class="fa-solid fa-share"></i> Share</button>
+                <button class="action-btn" onclick="copyArticleLink()"><i class="fa-solid fa-link"></i> Salin Link</button>
+            </div>
+        </article>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Halaman Kata milik Shafia. All rights reserved.</p>
+    </footer>
+
+    <!-- Script Salin Link Otomatis -->
+    <script>
+        function copyArticleLink() {
+            const currentUrl = window.location.href;
+            navigator.clipboard.writeText(currentUrl).then(() => {
+                alert('Tautan artikel berhasil disalin ke clipboard kamu! ✨');
+            }).catch(err => {
+                console.error('Gagal menyalin link: ', err);
+            });
+        }
+    </script>
+
+</body>
+</html>
